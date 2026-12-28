@@ -1,5 +1,7 @@
 # Fruit ripeness monitor
 
+https://alfariesmuhd-del.github.io/fruit-ripeness-monitor/
+
 3D model and simulation of a four-slot fruit ripeness monitor built into a shoe-box-size case (33 × 20 × 12 cm). A Raspberry Pi 4 is the master and an Arduino Uno is the slave. It sorts fruit into four stages: Unripe, Starting to ripen, Ripe and Overripe.
 
 ## Run it
